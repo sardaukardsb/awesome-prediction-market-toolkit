@@ -679,6 +679,8 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Best for:** rebuilding exactly what the order book looked like at any past moment.
   - **Team:** built and run solo, self-disclosed rather than anonymous.
   - **Pricing:** paid, from $29/mo per venue ([pricing](https://tickfoundry.com/pricing)); a free account gets one sample day per venue, no card.
+  - **Phase:** live.
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[Sardaukar Data](https://sardaukar.ai)**: Hourly Zstd Parquet archives of L2 order books and trades across Polymarket Global, Polymarket US, Kalshi, Hyperliquid (HIP-4, HIP-3, Perps, Spot), and PopDEX, plus hourly cross-venue event mapping.
   Live capture started Dec 2026; historical trade archives cover Polymarket back to 2020 and Kalshi back to June 2021. Read-only archive; local replay via MIT-licensed [preddata-sdk](https://github.com/sardaukardsb/preddata-sdk).
@@ -687,8 +689,6 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free 1st-of-month Parquet samples and US series metadata without a key; paid plans from $350/mo ([pricing](https://sardaukar.ai/#pricing)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
-  - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[PolyOrderbooks](https://polyorderbooks.com)**: Read-only REST API and Python SDK for historical Polymarket crypto markets: prices, volume, liquidity, spreads and L2 order book snapshots.
   Down to 1-second resolution on paid plans, with public [docs](https://docs.polyorderbooks.com).
